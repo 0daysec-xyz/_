@@ -1,4 +1,6 @@
 {
+  "id": "00o1234567890abcdefg",
+  "cell": "ok1",
   "_links": {
     "organization": {
       "href": "https://0daysec.xyz"
