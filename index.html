@@ -99,7 +99,7 @@ for(let c=0;c<4;c++){
   pre.textContent=block+block;pre.style.animationDuration=(18+c*4)+'s';
   col.appendChild(pre);rain.appendChild(col);
 }
-const verbs=['Thinking','Hunting','Hacking','Probing','Fuzzing','Breaking','Reversing','Striking'];
+const verbs=['Thinking','Hunting','Hacking','Probing','Fuzzing','Breaking','Reversing','Testing'];
 const q=matchMedia('(prefers-reduced-motion: reduce)');let i=0;
 setInterval(()=>{if(!q.matches)document.getElementById('v').textContent=verbs[++i%verbs.length]},1000);
 </script>
